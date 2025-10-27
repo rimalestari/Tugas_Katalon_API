@@ -1,0 +1,8477 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "array",
+  "items": [
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "null"
+        },
+        "last_name": {
+          "type": "null"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "null"
+        },
+        "job_level": {
+          "type": "null"
+        },
+        "salary": {
+          "type": "null"
+        },
+        "work_duration": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "null"
+        },
+        "job_level": {
+          "type": "null"
+        },
+        "salary": {
+          "type": "null"
+        },
+        "work_duration": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "null"
+        },
+        "job_level": {
+          "type": "null"
+        },
+        "salary": {
+          "type": "null"
+        },
+        "work_duration": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "username": {
+          "type": "string"
+        },
+        "job_position": {
+          "type": "string"
+        },
+        "job_level": {
+          "type": "string"
+        },
+        "salary": {
+          "type": "integer"
+        },
+        "work_duration": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "created_at",
+        "first_name",
+        "last_name",
+        "username",
+        "job_position",
+        "job_level",
+        "salary",
+        "work_duration"
+      ]
+    }
+  ]
+}

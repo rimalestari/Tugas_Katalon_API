@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify_Endpoint_Get_User_byId</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a2de1ccb-be5c-43f3-a2b0-6a3d41966b26</testCaseGuid>
+</TestCaseEntity>
